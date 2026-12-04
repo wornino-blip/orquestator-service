@@ -1,0 +1,10 @@
+require("dotenv").config();
+
+const app = require('./src/app');
+const { connectDB } = require('./src/db');
+
+const PORT = process.env.PORT || 8080;
+
+app.listen(PORT, () => {
+    console.log(`Servidor en http://localhost:${PORT}`);
+});
