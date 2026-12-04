@@ -1,3 +1,6 @@
+//PORT
+//ACQ-URL = http://localhost:3001/sample
+//PRED-URL = http://localhost:3002/predicitions
 async function predictionFetch(featrures, dataId){
     if(!response.ok) {
         throw new Error
@@ -17,5 +20,5 @@ async function workflow(){
     console.log(dataId);
     console.log(features);
 
-    const {predictionId, prediction} = await 
+    const {predictionId, prediction} = await
 }
